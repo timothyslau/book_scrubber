@@ -1,0 +1,22 @@
+# Swear wordlist for scrub_epub.py
+# One base word per line. Blank lines and lines starting with # are ignored.
+# Matching is case-insensitive, whole-word only, and automatically also catches
+# common plurals / verb forms (e.g. "damn" also catches damns, damned, damning).
+# So list the BASE word only; don't add every variant yourself.
+#
+# Add a "!" after a word (e.g. "cock!") to match it + plain plurals ONLY,
+# never verb forms -- this stops false positives like "cocked an eyebrow".
+
+fuck
+shit
+bastard
+asshole
+ass
+cunt
+bitch
+pussy
+dick
+cock!
+goddamn
+damn
+hell
